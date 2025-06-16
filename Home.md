@@ -16,6 +16,7 @@ Please refer to the following information about the purpose is for each branch o
 
 | Branch | Status | MPU | Description |
 | --- | --- | ---| --- |
+| [v2024.07/rzg3e](https://github.com/renesas-rz/renesas-u-boot-cip/tree/v2024.07/rzg3e) | active | RZ/G3E | BSP 1.0 |
 | [v2023.10/rz-asr](https://github.com/renesas-rz/renesas-u-boot-cip/tree/v2023.10/rz-asr) | active | RZ/G2H, /G2M, /G2N, /G2E, <br> RZ/G2L, /G2LC, /G2UL, | ARM System Ready |
 | [v2021.10/rz](https://github.com/renesas-rz/renesas-u-boot-cip/tree/v2021.10/rz) | active | RZ/G3S <br> RZ/G2H, /G2M, /G2N, /G2E, <br> RZ/G2L, /G2LC, /G2UL, <br>RZ/V2L<br>RZ/Five | VLP/G v3.0.0+ (5.10 kernel BSP) |
 | [v2021.10/rzg2](https://github.com/renesas-rz/renesas-u-boot-cip/tree/v2021.10/rzg2) | active | RZ/G2H, /G2M, /G2N, /G2E | VLP64 v1.0.12+ (4.19 kernel BSP) |
